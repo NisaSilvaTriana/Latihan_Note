@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "429715510429",
+    "project_id": "notifflutter-3687e",
+    "storage_bucket": "notifflutter-3687e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429715510429:android:680150a29117c13058b074",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYA5Gpmp8Dxnr6VKByCL0nXgx_yMAjzEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
